@@ -84,18 +84,8 @@ p {
   font-size: 42px;
 }
 
-about.html {
-  background-color: #eeebdd;
-  h1 {
-    color: #181717;
-    margin-left: 20px;
-    font-family: connemara-old-style, serif;
-    font-style: bold;
-    font-weight: 300;
-    font-size: 50px;
-  }
-}
-about.html {
+
+.homepage, .aboutpage {
   background-color: #eeebdd;
   h1 {
     color: #181717;
@@ -107,7 +97,9 @@ about.html {
     text-align: center;
   }
 }
-*/Gallery.html {
+/* Gallery */
+
+.gallerypage {
   background-color: #eeebdd;
   h1 {
     color: #181717;
@@ -117,7 +109,7 @@ about.html {
     font-weight: 300;
     font-size: 50px;
     text-align: center;
-    image-align: center;
+    /*image-align: center; */
 
   }
 }
